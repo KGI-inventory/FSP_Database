@@ -81,5 +81,7 @@
     <Build Include="dbo\Sequences\seq_inv_stock_alert_row_sequence.sql" />
     <Build Include="dbo\Sequences\seq_inv_item_unit_row_sequence.sql" />
     <Build Include="dbo\Sequences\seq_inv_inventory_row_sequence.sql" />
+    <Build Include="dbo\Tables\inv_serial_movement.sql" />
+    <Build Include="dbo\Sequences\seq_inv_serial_movement_row_sequence.sql" />
   </ItemGroup>
 </Project>

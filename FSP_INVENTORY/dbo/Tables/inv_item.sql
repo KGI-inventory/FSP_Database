@@ -16,12 +16,15 @@
     [max_issue_qty]       NUMERIC (18)   CONSTRAINT [df_inv_item_max_issue_qty] DEFAULT ((0)) NOT NULL,
     [deactivation_reason] NVARCHAR (200) CONSTRAINT [df_inv_item_deactivation_reason] DEFAULT (N'') NOT NULL,
     [activation_reason]   NVARCHAR (200) CONSTRAINT [df_inv_item_activation_reason] DEFAULT (N'') NOT NULL,
+    [is_serial_managed]   BIT            CONSTRAINT [df_inv_item_is_serial_managed] DEFAULT ((0)) NOT NULL,
     CONSTRAINT [pk_inv_item] PRIMARY KEY CLUSTERED ([row_sequence] ASC),
     CONSTRAINT [ck_inv_item_code] CHECK ([code]<>N'' AND [name]<>N'' AND [unit]<>N''),
     CONSTRAINT [ck_inv_item_issue_mode] CHECK ([issue_mode]=N'APPROVAL' OR [issue_mode]=N'EXEMPT'),
     CONSTRAINT [ck_inv_item_item_category_id] CHECK ([item_category_id]>(0)),
     CONSTRAINT [ck_inv_item_row_sequence] CHECK ([row_sequence]>(0))
 );
+
+
 
 
 GO

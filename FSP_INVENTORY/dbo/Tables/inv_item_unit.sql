@@ -16,7 +16,14 @@
 );
 
 
+
+
 GO
 CREATE UNIQUE NONCLUSTERED INDEX [idx_inv_item_unit_item_id_unit]
     ON [dbo].[inv_item_unit]([item_id] ASC, [unit] ASC);
+
+
+GO
+CREATE UNIQUE NONCLUSTERED INDEX [idx_inv_item_unit_item_id_factor]
+    ON [dbo].[inv_item_unit]([item_id] ASC, [factor] ASC);
 

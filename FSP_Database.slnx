@@ -1,9 +1,9 @@
 <Solution>
-  <Project Path="FSP_CORE/FSP_CORE.sqlproj">
+  <Project Path="FSP_CORE/FSP_CORE.sqlproj" Id="734d9839-7e21-4659-8878-11dd11ba3299">
     <Build />
     <Deploy />
   </Project>
-  <Project Path="FSP_INVENTORY/FSP_INVENTORY.sqlproj">
+  <Project Path="FSP_INVENTORY/FSP_INVENTORY.sqlproj" Id="65f595c9-4765-4a11-a44d-2a2fc7e3af3a">
     <Build />
     <Deploy />
   </Project>
